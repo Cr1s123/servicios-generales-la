@@ -67,7 +67,7 @@ const botonWhatsApp = document.getElementById("boton-whatsapp");
 // Reemplazaremos este número por el WhatsApp real del taller.
 // Formato: código de país + número, sin espacios ni símbolos.
 
-const numeroWhatsApp = "519XXXXXXXX";
+const numeroWhatsApp = "51981501953";
 
 if (botonWhatsApp) {
 
