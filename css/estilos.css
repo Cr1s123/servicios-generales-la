@@ -1419,16 +1419,27 @@ button:focus-visible {
     min-width: 0;
     height: clamp(340px, 38vw, 470px);
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 12px;
-    background: var(--grafito);
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+    background: transparent;
+}
+
+.portada-visual::before {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+        linear-gradient(90deg, var(--negro) 0%, rgba(21, 43, 61, 0.68) 10%, transparent 42%),
+        linear-gradient(180deg, var(--negro) 0%, rgba(21, 43, 61, 0.35) 10%, transparent 24%);
+    content: "";
+    pointer-events: none;
 }
 
 .portada-visual::after {
     position: absolute;
-    inset: 45% 0 0;
-    background: linear-gradient(180deg, transparent, rgba(13, 30, 44, 0.82));
+    inset: 0;
+    z-index: 1;
+    background:
+        linear-gradient(0deg, var(--negro) 0%, rgba(21, 43, 61, 0.4) 9%, transparent 32%),
+        linear-gradient(270deg, rgba(21, 43, 61, 0.4), transparent 12%);
     content: "";
     pointer-events: none;
 }
@@ -1439,49 +1450,6 @@ button:focus-visible {
     height: calc(100% + 38px);
     object-fit: cover;
     object-position: center 54%;
-}
-
-.portada-imagen-dato {
-    position: absolute;
-    top: 18px;
-    left: 20px;
-    z-index: 1;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 10px 12px;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 7px;
-    background: rgba(21, 43, 61, 0.82);
-    backdrop-filter: blur(8px);
-    color: #fff;
-}
-
-.portada-punto {
-    width: 10px;
-    height: 10px;
-    flex: 0 0 10px;
-    border-radius: 50%;
-    background: var(--amarillo);
-    box-shadow: 0 0 0 5px rgba(242, 138, 115, 0.18);
-}
-
-.portada-imagen-dato div {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-}
-
-.portada-imagen-dato div span {
-    color: rgba(255, 255, 255, 0.72);
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 1.7px;
-}
-
-.portada-imagen-dato strong {
-    font-size: 14px;
-    font-weight: 700;
 }
 
 .servicios-grid {
